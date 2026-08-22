@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/codexppt/slide_spec.schema.json",
+  "title": "CodexPPT Slide Specification",
+  "type": "object",
+  "required": ["spec_version", "slide", "reference", "elements", "coverage_audit"],
+  "properties": {
+    "spec_version": {"type": "string"},
+    "project": {"type": "string"},
+    "slide": {"type": "integer", "minimum": 1},
+    "mode": {"enum": ["REBUILD", "REPAIR", "EXTRACT", "QA"]},
+    "reference": {
+      "type": "object",
+      "required": ["width_px", "height_px"],
+      "properties": {
+        "source_file": {"type": ["string", "null"]},
+        "source_page": {"type": ["integer", "null"]},
+        "width_px": {"type": "number", "exclusiveMinimum": 0},
+        "height_px": {"type": "number", "exclusiveMinimum": 0},
+        "slide_width_in": {"type": "number", "exclusiveMinimum": 0},
+        "slide_height_in": {"type": "number", "exclusiveMinimum": 0}
+      }
+    },
+    "elements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "implementation", "z_order"],
+        "allOf": [
+          {
+            "anyOf": [
+              {"required": ["bbox_px"]},
+              {"required": ["geometry_px"]}
+            ]
+          }
+        ],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "type": {"type": "string", "minLength": 1},
+          "implementation": {"type": "string", "minLength": 1},
+          "z_order": {"type": "number"},
+          "bbox_px": {
+            "type": "object",
+            "required": ["x", "y", "w", "h"],
+            "properties": {
+              "x": {"type": "number"},
+              "y": {"type": "number"},
+              "w": {"type": "number", "minimum": 0},
+              "h": {"type": "number", "minimum": 0}
+            }
+          },
+          "geometry_px": {"type": "object"}
+        }
+      }
+    },
+    "coverage_audit": {
+      "type": "object",
+      "required": ["expected_visible_elements", "registered_elements", "unregistered_visible_elements", "gate_passed"],
+      "properties": {
+        "expected_visible_elements": {"type": "integer", "minimum": 0},
+        "registered_elements": {"type": "integer", "minimum": 0},
+        "unregistered_visible_elements": {"type": "array"},
+        "gate_passed": {"type": "boolean"}
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "S01_Asset_001",
+  "slide": 1,
+  "type": "asset",
+  "asset_kind": "svg",
+  "asset": "assets/svg/icons/example.svg",
+  "bbox_px": {"x": 0, "y": 0, "w": 100, "h": 100},
+  "visible_bbox_px": {"x": 10, "y": 10, "w": 80, "h": 80},
+  "source_coordinate_system": {"width_px": 1600, "height_px": 900},
+  "preserve_aspect_ratio": true,
+  "crop": null,
+  "opacity": 1.0,
+  "rotation_deg": 0,
+  "z_order": 4,
+  "implementation": "svg",
+  "editable": false,
+  "notes": "Track both placement bbox and visible-content bbox when the file has internal whitespace."
+}

@@ -1,0 +1,26 @@
+{
+  "id": "S01_Connector_001",
+  "slide": 1,
+  "type": "connector",
+  "geometry_px": {
+    "points": [[100, 100], [150, 100], [150, 160], [220, 160]],
+    "path_type": "orthogonal_polyline"
+  },
+  "stroke": {
+    "color": "#5A6E68",
+    "width_px": 1.0,
+    "dash": "solid",
+    "opacity": 1.0
+  },
+  "arrowhead": {
+    "start": "none",
+    "end": "triangle",
+    "size": "small"
+  },
+  "source_element_id": "S01_Node_A",
+  "target_element_id": "S01_Node_B",
+  "z_order": 3,
+  "implementation": "native_connector",
+  "editable": true,
+  "notes": "Use explicit visible path geometry. Do not infer hidden graph semantics."
+}

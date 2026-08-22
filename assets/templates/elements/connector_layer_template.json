@@ -1,0 +1,15 @@
+{
+  "id": "S01_ConnectorLayer_001",
+  "slide": 1,
+  "type": "connector_layer",
+  "asset": "assets/svg/connectors/P01_connectors_full.svg",
+  "bbox_px": {"x": 0, "y": 0, "w": 1600, "h": 900},
+  "source_coordinate_system": {"width_px": 1600, "height_px": 900},
+  "preserve_aspect_ratio": true,
+  "place_below": ["native_course_nodes", "native_text"],
+  "place_above": ["background"],
+  "z_order": 3,
+  "implementation": "svg_connector_layer",
+  "editable": false,
+  "notes": "For dense relation networks. Trace visible topology; do not semantically invent routes."
+}

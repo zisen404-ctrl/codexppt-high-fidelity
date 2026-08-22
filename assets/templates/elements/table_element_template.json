@@ -1,0 +1,34 @@
+{
+  "id": "S01_Table_001",
+  "slide": 1,
+  "type": "table",
+  "bbox_px": {"x": 0, "y": 0, "w": 800, "h": 300},
+  "ppt_inches": {"x": 0.0, "y": 0.0, "w": 6.666667, "h": 2.5},
+  "rows": 5,
+  "columns": 4,
+  "row_heights_px": [60, 60, 60, 60, 60],
+  "column_widths_px": [200, 200, 200, 200],
+  "cells": [
+    {
+      "row": 0,
+      "col": 0,
+      "text": "CELL_TEXT",
+      "fill": "#FFFFFF",
+      "text_color": "#000000",
+      "font_family": "Microsoft YaHei",
+      "font_size_pt": 14,
+      "font_weight": "regular",
+      "alignment": "center",
+      "vertical_alignment": "middle"
+    }
+  ],
+  "grid": {
+    "color": "#BFBFBF",
+    "width_px": 1.0,
+    "outer_border_width_px": 1.0
+  },
+  "z_order": 5,
+  "implementation": "native_table",
+  "editable": true,
+  "notes": "All visible row heights, column widths, merged cells, fills, and text runs should be explicitly specified."
+}

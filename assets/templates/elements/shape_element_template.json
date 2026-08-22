@@ -1,0 +1,22 @@
+{
+  "id": "S01_Shape_001",
+  "slide": 1,
+  "type": "shape",
+  "shape_type": "rounded_rectangle",
+  "bbox_px": {"x": 0, "y": 0, "w": 100, "h": 50},
+  "ppt_inches": {"x": 0.0, "y": 0.0, "w": 0.833333, "h": 0.416667},
+  "fill": {"color": "#FFFFFF", "opacity": 1.0},
+  "stroke": {
+    "color": "#000000",
+    "width_px": 1.0,
+    "dash": "solid",
+    "opacity": 1.0
+  },
+  "corner_radius_px": null,
+  "rotation_deg": 0,
+  "z_order": 5,
+  "implementation": "native_shape",
+  "editable": true,
+  "source_asset": null,
+  "notes": "Specify visible corner radius and stroke geometry when present."
+}

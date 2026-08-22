@@ -1,0 +1,32 @@
+{
+  "id": "S01_Text_001",
+  "slide": 1,
+  "type": "text",
+  "text": "EXACT_VISIBLE_TEXT",
+  "bbox_px": {"x": 0, "y": 0, "w": 100, "h": 30},
+  "ppt_inches": {"x": 0.0, "y": 0.0, "w": 0.833333, "h": 0.25},
+  "font": {
+    "candidate_family": "Microsoft YaHei",
+    "size_pt": 18,
+    "weight": "regular",
+    "italic": false,
+    "underline": false,
+    "color": "#000000",
+    "character_spacing_pt": 0.0
+  },
+  "paragraph": {
+    "alignment": "left",
+    "vertical_alignment": "middle",
+    "line_spacing": null,
+    "space_before_pt": 0,
+    "space_after_pt": 0,
+    "wrap": true
+  },
+  "rotation_deg": 0,
+  "opacity": 1.0,
+  "z_order": 10,
+  "implementation": "native_text",
+  "editable": true,
+  "source_asset": null,
+  "notes": "Preserve exact wording, punctuation, line breaks, and visual geometry."
+}

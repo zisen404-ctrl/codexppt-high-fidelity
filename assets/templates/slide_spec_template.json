@@ -1,0 +1,26 @@
+{
+  "spec_version": "1.0",
+  "project": "PROJECT_NAME",
+  "slide": 1,
+  "mode": "REBUILD",
+  "reference": {
+    "source_file": "reference/source.pdf",
+    "source_page": 1,
+    "width_px": 1600,
+    "height_px": 900,
+    "slide_width_in": 13.333333,
+    "slide_height_in": 7.5
+  },
+  "page_background": {
+    "type": "solid",
+    "color": "#FFFFFF"
+  },
+  "elements": [],
+  "coverage_audit": {
+    "expected_visible_elements": 0,
+    "registered_elements": 0,
+    "unregistered_visible_elements": [],
+    "gate_passed": false
+  },
+  "notes": "Do not begin reconstruction until EVERY visible element is registered and gate_passed is true."
+}

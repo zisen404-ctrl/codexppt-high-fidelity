@@ -1,0 +1,48 @@
+{
+  "spec_version": "1.0",
+  "project": "ExampleDeck",
+  "slide": 3,
+  "mode": "REBUILD",
+  "reference": {
+    "source_file": "reference/source.pdf",
+    "source_page": 3,
+    "width_px": 1600,
+    "height_px": 900,
+    "slide_width_in": 13.333333,
+    "slide_height_in": 7.5
+  },
+  "page_background": {"type": "solid", "color": "#FFFFFF"},
+  "elements": [
+    {
+      "id": "S03_Number",
+      "slide": 3,
+      "type": "text",
+      "text": "01",
+      "bbox_px": {"x": 55, "y": 119, "w": 112, "h": 92},
+      "font": {"candidate_family": "Bahnschrift Condensed", "size_pt": 60, "weight": "regular", "color": "#BA080A"},
+      "z_order": 10,
+      "implementation": "native_text",
+      "editable": true
+    },
+    {
+      "id": "S03_MainFrame",
+      "slide": 3,
+      "type": "shape",
+      "shape_type": "rounded_rectangle",
+      "bbox_px": {"x": 54, "y": 227, "w": 1494, "h": 616},
+      "fill": {"color": "#FFFFFF", "opacity": 0.0},
+      "stroke": {"color": "#C86162", "width_px": 1.4, "dash": "solid", "opacity": 1.0},
+      "corner_radius_px": 17,
+      "z_order": 2,
+      "implementation": "native_shape",
+      "editable": true
+    }
+  ],
+  "coverage_audit": {
+    "expected_visible_elements": 2,
+    "registered_elements": 2,
+    "unregistered_visible_elements": [],
+    "gate_passed": true
+  },
+  "notes": "Example only; production specs should register every visible element on the slide."
+}
